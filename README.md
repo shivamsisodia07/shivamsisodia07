@@ -37,3 +37,7 @@
     <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/shivamsisodia07/shivamsisodia07/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+</p>
